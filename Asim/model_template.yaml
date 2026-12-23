@@ -1,0 +1,5 @@
+team: 3A-climate
+data_sources: CHIRPS rainfall, MODIS vegetation index
+method: gradient boosting on lagged rainfall and vegetation features
+uses_fewsnet_projections: no
+notes: # optional: anything we should know, e.g. probabilities converted from a single phase, or data revised after the fact
